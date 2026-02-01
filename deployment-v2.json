@@ -1,0 +1,21 @@
+{
+  "network": "Base Mainnet",
+  "chainId": 8453,
+  "timestamp": "2026-02-02T04:00:00Z",
+  "contracts": {
+    "AnalysisToken": {
+      "address": "0x54517a2e0fc8f0B89B8b672f1314117c3c43eaCf",
+      "description": "Soulbound ERC721 NFT for verified analyses"
+    },
+    "AnalysisRegistryV2": {
+      "address": "0xA877665bA4281813F79AcbF3bB55BEFd12CE9E49",
+      "description": "Enhanced registry with NFT integration and tagging"
+    },
+    "AnalysisCurator": {
+      "address": "0xEe2379AC498F051E676F8cDC2958Edaa7Ca0ddA7",
+      "description": "Decentralized curation with reputation and bonds"
+    }
+  },
+  "deployer": "0x62E6D3914c8e211dc27A27080B6eCf283979D60d",
+  "previousRegistry": "0x946a6632B3741c72a681e8B7a4B9349435797A67"
+}
